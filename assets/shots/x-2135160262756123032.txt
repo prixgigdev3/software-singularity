@@ -1,0 +1,7 @@
+Boris Cherny
+@bcherny
+·
+Over the past few months, I have been thinking more than ever about the era of software that we are in. Programming, the way teams build, the time scales we plan on, and the ambitions we aim for are changing. We all get to decide what's next.
+borischerny.com
+We are entering the software singularity
+In 1948, the era of software began. Starting with machine code, we began to program by loading virtual instructions into a computer’s memory rather than using physical punch cards and switches as we...
